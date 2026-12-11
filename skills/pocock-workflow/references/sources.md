@@ -12,7 +12,7 @@ Primary source: NetworkChuck, How to Actually Code with AI (ft. Matt Pocock), pu
 - Deep modules and behavioral checks: https://www.youtube.com/watch?v=mU8WKII1gpk&t=3309s
 - Deterministic delivery: https://www.youtube.com/watch?v=mU8WKII1gpk&t=5061s
 
-The portability adapters and task templates are synthesis. Spec Kit, the cumulative 10-attempt cap and the architecture/refactor rule are the author's own choices, not Matt Pocock's. The interview's model preferences and context comfort point are observations, not universal settings. Harness behavior sources are in harnesses.md. The official package remains the source for its engineering procedures; this coordinating skill is the author's own.
+The portability adapters and task templates are synthesis. Spec Kit, the cumulative 10-attempt cap, the architecture/refactor rule and the local delegation preference are the author's own choices, not Matt Pocock's. The interview's model preferences and context comfort point are observations, not universal settings. Harness behavior sources are in harnesses.md. The official package remains the source for its engineering procedures; this coordinating skill is the author's own.
 
 ## Earlier source review
 

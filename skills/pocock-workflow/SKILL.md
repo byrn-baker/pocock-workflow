@@ -1,6 +1,6 @@
 ---
 name: pocock-workflow
-description: Coordinate Spec Kit coding work with Matt Pocock's engineering skills, bounded implementation loops, and context handoffs across Claude Code, Codex and Enjoy. Use for starting or resuming project work and cross-harness delegation, not general conversation or document editing.
+description: Coordinate Spec Kit coding work with Matt Pocock's engineering skills, bounded implementation loops, and context handoffs across Enjoy, Claude Code, Codex, and Herdr. Use for starting or resuming project work and cross-harness delegation, not general conversation or document editing.
 ---
 
 # Pocock workflow
@@ -37,7 +37,7 @@ For a cross-repo feature, trace one observable behavior across the boundary. Rec
 
 Use the project's Spec Kit process and the installed Matt skills together. Keep documentation proportional. For authorized implementation or repair, set the cumulative attempt cap before starting (default 10 here). Record each attempt, command, result and diff findings. Stop on verified success, a real blocker or the cap. Keep human judgment in the loop where acceptance is subjective. Before an unattended run, verify the runner, isolation and agent launch on the target OS. Retain existing delegation and external-action boundaries.
 
-Carry the attempt count across sessions and agents. Keep acceptance checks and authorization intact when repairing failures. Once checks pass and the full diff is reviewed, stop the loop; a cap is a maximum, not a target. When work is delegated to another agent or model, the coordinating agent keeps independent verification, complete diff review and final integration; the delegate's own tests do not authorize integration or publication.
+Carry the attempt count across sessions and agents. Keep acceptance checks and authorization intact when repairing failures. Once checks pass and the full diff is reviewed, stop the loop; a cap is a maximum, not a target. For small authorized coding work, prefer an installed local coding delegate when the repository permits it and the user has not asked for direct work. When work is delegated to another agent or model, the coordinating agent keeps independent verification, complete diff review and final integration; the delegate's own tests do not authorize integration or publication.
 
 Finish with the result, authoritative task references, tested revision and observed evidence, unresolved gaps, and next action. Distinguish implemented, tested, merged, deployed, and verified-live states. Use risk and reversibility to choose review depth; preserve already-granted authorization without repeatedly asking for it. A useful retrospective turns one demonstrated recurring failure into a check, clearer interface, or focused instruction.
 

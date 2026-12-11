@@ -35,7 +35,7 @@ In `../<name>`:
 
 ## 4. Register it in the Home Repo
 Add one line under `## Projects` in this repo's `AGENTS.md`:
-`- <name>: <purpose>. Path: ../<name>. Remote: <url, or "none yet">.`
+`- <name>: <purpose>. Path: <absolute path of ../<name>>. Remote: <url, or "none yet">.`
 Commit it in the Home Repo.
 
 ## 5. GitHub, only if the user said yes in step 1

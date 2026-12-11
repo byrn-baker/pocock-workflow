@@ -10,7 +10,7 @@ This is my own skill. It is not part of Matt Pocock's package, and the interview
 
 ## Works with any harness
 
-It is a plain `SKILL.md` folder, so it works in any agent or harness that reads skills: Claude Code, Codex, or an app that runs them, such as Enjoy. Nothing in it depends on one app.
+It is a plain `SKILL.md` folder, so it works in any agent or harness that reads skills: Claude Code, Codex, or an app that runs them, such as Enjoy or Herdr. Nothing in it depends on one app.
 
 ## Install
 
